@@ -1,0 +1,6 @@
+{
+  "name": "Fitzpatrick Thresholding Fairness Review",
+  "description": "Intro to AI research prototype auditing psoriasis lesion segmentation thresholds across Fitzpatrick skin-tone groups (Stothers et al., arXiv:2510.06655). Not a diagnostic tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
